@@ -9,7 +9,7 @@
   "next_action": "CONNECT_AUTHENTICATED_CODEX_PRODUCT_CONSUMER",
   "last_successful_action": "RECOVERED_READ_ONLY_PROBE_WITHOUT_REPLAY",
   "last_worker_run": {
-    "run": "47607571905",
+    "run": "47629731307",
     "attempt": 1
   },
   "last_browser_qa": {
@@ -32,9 +32,9 @@
     "status": "PASS"
   },
   "last_checkpoint": {
-    "run": "47629706123",
-    "action": "BROWSER_NO_PENDING_TASK",
-    "at": "2026-12-06T08:47:47.934Z"
+    "run": "47629731307",
+    "action": "OWNER_AUTHENTICATION_GATE",
+    "at": "2026-12-06T08:48:02.727Z"
   },
   "gates": {
     "LANDING_UI": {
@@ -881,7 +881,7 @@
     "receipt_commit": "d589cbf41089815d8a7106c789f2b6f7563b52a0",
     "recovered_run": "40680490660"
   },
-  "revision": 946,
+  "revision": 947,
   "pending_zones": {
     "ui": true,
     "product": true,
