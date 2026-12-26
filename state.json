@@ -9,7 +9,7 @@
   "next_action": "CONNECT_AUTHENTICATED_CODEX_PRODUCT_CONSUMER",
   "last_successful_action": "RECOVERED_READ_ONLY_PROBE_WITHOUT_REPLAY",
   "last_worker_run": {
-    "run": "51855452857",
+    "run": "51879312982",
     "attempt": 1
   },
   "last_browser_qa": {
@@ -32,9 +32,9 @@
     "status": "PASS"
   },
   "last_checkpoint": {
-    "run": "51855452857",
+    "run": "51879312982",
     "action": "OWNER_AUTHENTICATION_GATE",
-    "at": "2026-12-25T22:10:44.983Z"
+    "at": "2026-12-26T01:44:45.400Z"
   },
   "gates": {
     "LANDING_UI": {
@@ -184,7 +184,7 @@
     },
     "PRODUCT_PERIODIC_WAKE": {
       "status": "PASS",
-      "evidence": "Observed GitHub schedule event in run 51851769098"
+      "evidence": "Observed GitHub schedule event in run 51879312982"
     }
   },
   "stages": {
@@ -881,7 +881,7 @@
     "receipt_commit": "d589cbf41089815d8a7106c789f2b6f7563b52a0",
     "recovered_run": "40680490660"
   },
-  "revision": 1183,
+  "revision": 1184,
   "pending_zones": {
     "ui": true,
     "product": true,
