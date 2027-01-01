@@ -32,9 +32,9 @@
     "status": "PASS"
   },
   "last_checkpoint": {
-    "run": "53121688573",
-    "action": "OWNER_AUTHENTICATION_GATE",
-    "at": "2027-01-01T09:50:35.233Z"
+    "run": "53139822016",
+    "action": "BROWSER_NO_PENDING_TASK",
+    "at": "2027-01-01T12:40:41.608Z"
   },
   "gates": {
     "LANDING_UI": {
@@ -881,7 +881,7 @@
     "receipt_commit": "d589cbf41089815d8a7106c789f2b6f7563b52a0",
     "recovered_run": "40680490660"
   },
-  "revision": 1280,
+  "revision": 1281,
   "pending_zones": {
     "ui": true,
     "product": true,
